@@ -1,0 +1,82 @@
+.mybg {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../asset/images/Sawah.jpg') no-repeat center center/cover;
+    background-size: cover;
+}
+
+.intro {
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.title {
+    font-size: 4rem;
+    font-weight: bold;
+    line-height: 1;
+    text-shadow: 2px 2px black;
+    letter-spacing: 3px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+.subtitle {
+    font-family: 'Avenir', sans-serif;
+    margin-top: 30px;
+    text-shadow: 1px 1px black;
+    letter-spacing: 2px;
+}
+
+.trending {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../asset/images/Padi.jpg') no-repeat center center/cover;
+    background-size: cover;
+}
+
+.user {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../asset/images/corn.png') no-repeat center center/cover;
+    background-size: cover;
+}
+
+.cardDesa {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.desaImage {
+    height: 12rem;
+    object-fit: cover;
+}
+
+.motionButton {
+    background-color: #28a745;
+    font-family: 'Avenir', sans-serif;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.scroll-box::-webkit-scrollbar {
+  display: none;
+}
+
+div {
+  overflow-y: scroll; /* scroll tetap aktif */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+
+
+
